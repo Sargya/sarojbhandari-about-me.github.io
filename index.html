@@ -1,0 +1,256 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Saroj Bhandari - HTML Forms</title>
+
+    <!-- Last Updated: April 25, 2026 7:30 PM -->
+
+    <link rel="stylesheet" href="Saroj_formstyles.css" />
+  </head>
+
+  <body>
+    <div class="page-wrapper">
+      <header class="top-section">
+        <img src="ecu_logo.png" alt="ECU Logo" class="logo" />
+
+        <nav>
+          <h1>Page Navigation</h1>
+          <ul>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#classes">Classes</a></li>
+            <li><a href="#forms">HTML Forms</a></li>
+            <li><a href="#hobbies">Hobbies</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <section id="about" class="about-section">
+        <div class="about-text">
+          <h1>About Me</h1>
+          <p class="highlight"><b>My name is Saroj Bhandari.</b></p>
+          <p class="highlight"><i>My major is Computer Science.</i></p>
+          <p class="highlight"><u>I am a sophomore.</u></p>
+        </div>
+
+        <img src="image.png" alt="My Photo" class="profile-photo" />
+      </section>
+
+      <section id="classes">
+        <h2>Classes</h2>
+        <p>This semester I am taking the following classes:</p>
+
+        <div class="container">
+          <div class="grid-1">
+            <h2>CMPSC 3323 - Internet Programming</h2>
+            <p>
+              This course focuses on web development using HTML, CSS, and
+              website design.
+            </p>
+          </div>
+
+          <div class="grid-2">
+            <h2>Advanced Java</h2>
+            <p>
+              This course teaches advanced Java concepts and object-oriented
+              programming.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <h2>Theory of Programming</h2>
+            <p>
+              This class explains programming language concepts, syntax, and
+              semantics.
+            </p>
+          </div>
+
+          <div class="grid-4">
+            <h2>Computer Science</h2>
+            <p>
+              This class helps improve coding, logic, and problem-solving
+              skills.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- New HTML Forms Assignment Section -->
+      <section id="forms" class="forms-section">
+        <h2>Interactive HTML Forms Section</h2>
+        <p class="forms-intro">
+          This section uses HTML forms, CSS styling, and JavaScript functions to
+          create interactive results.
+        </p>
+
+        <div class="forms-grid">
+          <div class="form-card">
+            <h3>Arithmetic Calculator</h3>
+
+            <form onsubmit="calculate(event)">
+              <label for="num1">First Number</label>
+              <input
+                type="number"
+                id="num1"
+                placeholder="Enter first number"
+                required
+              />
+
+              <label for="num2">Second Number</label>
+              <input
+                type="number"
+                id="num2"
+                placeholder="Enter second number"
+                required
+              />
+
+              <p class="small-title">Choose Operator</p>
+
+              <div class="radio-group">
+                <label
+                  ><input type="radio" name="op" value="add" checked />
+                  Add</label
+                >
+                <label
+                  ><input type="radio" name="op" value="sub" /> Subtract</label
+                >
+                <label
+                  ><input type="radio" name="op" value="mul" /> Multiply</label
+                >
+                <label
+                  ><input type="radio" name="op" value="div" /> Divide</label
+                >
+              </div>
+
+              <button type="submit">Calculate</button>
+            </form>
+          </div>
+
+          <div class="form-card">
+            <h3>Factorial Calculator</h3>
+
+            <form onsubmit="factorial(event)">
+              <label for="fact">Enter Integer</label>
+              <input
+                type="number"
+                id="fact"
+                placeholder="Example: 5"
+                required
+              />
+
+              <button type="submit">Find Factorial</button>
+            </form>
+          </div>
+
+          <div class="form-card">
+            <h3>Fibonacci Calculator</h3>
+
+            <form onsubmit="fibonacci(event)">
+              <label for="fib">Enter Nth Number</label>
+              <input type="number" id="fib" placeholder="Example: 8" required />
+
+              <button type="submit">Find Fibonacci</button>
+            </form>
+          </div>
+
+          <div class="form-card">
+            <h3>Maximum, Minimum & Range</h3>
+
+            <form onsubmit="minmax(event)">
+              <label for="n1">First Number</label>
+              <input
+                type="number"
+                id="n1"
+                placeholder="Enter first number"
+                required
+              />
+
+              <label for="n2">Second Number</label>
+              <input
+                type="number"
+                id="n2"
+                placeholder="Enter second number"
+                required
+              />
+
+              <label for="n3">Third Number</label>
+              <input
+                type="number"
+                id="n3"
+                placeholder="Enter third number"
+                required
+              />
+
+              <button type="submit">Calculate Values</button>
+            </form>
+          </div>
+
+          <div class="form-card full-card">
+            <h3>Mailing List Sign-Up</h3>
+
+            <form onsubmit="signup(event)" class="mail-form">
+              <div>
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" placeholder="John" required />
+              </div>
+
+              <div>
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" placeholder="Doe" required />
+              </div>
+
+              <div>
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="john@email.com"
+                  required
+                />
+              </div>
+
+              <div>
+                <label for="zip">ZIP Code</label>
+                <input type="text" id="zip" placeholder="12345" required />
+              </div>
+
+              <div class="button-row">
+                <button type="submit">Submit Sign-Up</button>
+                <button type="reset" class="reset-btn">Reset Form</button>
+              </div>
+            </form>
+
+            <div id="output">
+              <h4>Submitted Sign-Ups</h4>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="hobbies">
+        <h2>Hobbies</h2>
+
+        <div class="hobby-box">
+          <ul>
+            <li>Playing football</li>
+            <li>Coding</li>
+            <li>Watching movies</li>
+          </ul>
+
+          <iframe
+            src="https://www.youtube.com/embed/tgbNymZ7vqY"
+            title="Hobby Video"
+          ></iframe>
+        </div>
+      </section>
+
+      <section>
+        <h2>Links</h2>
+        <p>
+          <a href="https://www.ecok.edu" target="_blank">ECU Homepage</a>
+        </p>
+      </section>
+    </div>
+
+    <script src="Saroj_forms.js"></script>
+  </body>
+</html>
